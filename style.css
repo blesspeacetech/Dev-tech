@@ -1,0 +1,42 @@
+* {
+    margin: 7;
+    padding: 5;
+    box-sizing: border-box;
+}
+.highlight {
+    background-color: yellow;
+}
+#header {
+    font-size: 24px;
+    font-weight: bold;
+    color: brown;
+}
+p::first-letter {
+    color: blue;
+    font-size: 2rem;
+    font-weight: bold;
+}
+.subscribe{
+    background-color: brown;
+    color: blue;
+    border: none;
+    height: 36px;
+    width: 105px;
+    border-radius: 2px;
+    cursor: pointer;
+    margin-right: 8px;
+}
+/*div a {
+    display: inline block;
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    text-decoration: none;
+    background-color: yellow;
+    color: green;
+    border-radius: 10px;
+}
+
+div a:hover {
+    color: red;
+    background-color: blue;
+}
